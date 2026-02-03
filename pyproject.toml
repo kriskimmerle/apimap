@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "apimap"
+version = "1.0.0"
+description = "API Endpoint Security Mapper — extract routes from Flask/FastAPI/Django/Starlette via static analysis. Zero deps."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{name = "Kris Kimmerle"}]
+keywords = ["api", "security", "flask", "fastapi", "django", "endpoints", "routes", "static-analysis"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.urls]
+Homepage = "https://github.com/kriskimmerle/apimap"
+Repository = "https://github.com/kriskimmerle/apimap"
+
+[project.scripts]
+apimap = "apimap:main"
